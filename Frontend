@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agriculture Farm Management System</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+    }
+
+    header {
+      background: #2d572c;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #238823;
+    }
+
+    nav a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      background: #1a5e1a;
+    }
+
+    .container {
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #2d572c;
+    }
+
+    footer {
+      background: #2d572c;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Agriculture Farm Management System</h1>
+  </header>
+
+  <!-- Navigation Menu -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="register.html">Register</a>
+    <a href="login.html">Login</a>
+    <a href="#farm-records">Farm Records</a>
+    <a href="logout.html">Logout</a>
+  </nav>
+
+  <!-- Main Container -->
+  <div class="container">
+    
+    <div class="card">
+      <h2>Welcome Farmer!</h2>
+      <p>This is your farm management dashboard. From here, you can manage crops, livestock, and resources.</p>
+    </div>
+
+    <div class="card" id="farm-records">
+      <h2>Farm Records</h2>
+      <p>📌 Track your crop yields, livestock, and expenses here.</p>
+      <ul>
+        <li>🌾 Crop Production Records</li>
+        <li>🐄 Dairy & Livestock Records</li>
+        <li>📊 Expense & Profit Analysis</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Upcoming Tasks</h2>
+      <p>✔ Water crops tomorrow<br>
+         ✔ Vaccinate cattle on Sunday<br>
+         ✔ Harvest wheat next week</p>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Agriculture Farm Management System | All Rights Reserved
+  </footer>
+
+</body>
+</html>
